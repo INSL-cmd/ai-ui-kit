@@ -1,3 +1,10 @@
+## 🚀 Premium Version
+¿Te gusta este proyecto y quieres ahorrarte horas de diseño? 
+He creado una versión Premium completa, bilingüe y lista para producción.
+
+👉 **[¡Consigue la plantilla SaaS AI completa aquí!](https://renanlemus.gumroad.com/l/jauix?_gl=1*c58lba*_ga*MjEyMzY3MDM2NC4xNzc1ODUwODg4*_ga_6LJN6D94N6*czE3Nzc1MDAxMzckbzIkZzEkdDE3Nzc1MDE1NjckajU4JGwwJGgw)**
+
+---
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
